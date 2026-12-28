@@ -242,7 +242,7 @@ Please consider using [CometWorks/skills](https://github.com/CometWorks/skills) 
 
 ### Publishing your plugin
 
-- Register **client** plugins into [PluginHub](https://github.com/StarCpt/PluginHub/),
+- Register **client** plugins into [PluginHub](https://github.com/CometWorks/se1-pulsar-hub/),
   so they become available in Pulsar.
 - Register **server** plugins into [MagnetarHub](https://github.com/CometWorks/magnetar-hub),
   so they become available in Magnetar.
