@@ -109,9 +109,9 @@ Each successful build then copies itself into its loader's `Local` plugin folder
 | `ServerPlugin` | `net10.0` | `<MagnetarData>/Local/`                           |
 
 Pulsar identifies a plugin by its folder, so the client DLL is copied as `plugin.dll`, its
-symbols as `plugin.pdb` and the PluginHub registration XML from the repository root as
+symbols as `plugin.pdb` and the Pulsar Hub registration XML from the repository root as
 `plugin.xml`. Magnetar identifies a plugin by its DLL file name, so the server plugin is
-copied flat as `<PluginName>.dll`, with the MagnetarHub registration XML next to it as
+copied flat as `<PluginName>.dll`, with the Magnetar Hub registration XML next to it as
 `<PluginName>.dll.xml`. Either way the loader shows the plugin under its friendly name and
 honours the runtime and platform restrictions declared in the XML.
 
@@ -242,9 +242,9 @@ Please consider using [CometWorks/skills](https://github.com/CometWorks/skills) 
 
 ### Publishing your plugin
 
-- Register **client** plugins into [PluginHub](https://github.com/CometWorks/se1-pulsar-hub/),
+- Register **client** plugins into [Pulsar Hub](https://github.com/CometWorks/se1-pulsar-hub/),
   so they become available in Pulsar.
-- Register **server** plugins into [MagnetarHub](https://github.com/CometWorks/magnetar-hub),
+- Register **server** plugins into [Magnetar Hub](https://github.com/CometWorks/magnetar-hub),
   so they become available in Magnetar.
 
 ### Communication
@@ -257,5 +257,5 @@ Please consider using [CometWorks/skills](https://github.com/CometWorks/skills) 
 
 - Always consider finding a new maintainer, ask around at least once.
 - If you ever abandon the project, then make it clear on its GitHub page.
-- Abandoned projects should be made hidden on PluginHub and MagnetarHub.
+- Abandoned projects should be made hidden on Pulsar Hub and Magnetar Hub.
 - Keep the code available on GitHub, so it can be forked and continued by others.
